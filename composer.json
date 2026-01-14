@@ -1,0 +1,14 @@
+{
+    "name": "dell/projet-x",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "\"Delta105\""
+        }
+    ],
+    "require": {}
+}
