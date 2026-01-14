@@ -8,11 +8,20 @@ public string $email;
 public string $password;
 
 
+
+public function register()
+{
+    return "User successfully register";
+}
+
+
+
 public function login()
 {
     echo 'login';
 
 
 }
+
 }
 ?>
