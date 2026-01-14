@@ -7,6 +7,12 @@ public string $username;
 public string $email;
 public string $password;
 
-}
 
+public function login()
+{
+    echo 'login';
+
+
+}
+}
 ?>
